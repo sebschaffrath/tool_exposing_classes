@@ -1,0 +1,14 @@
+[project]
+name = "tool-exposing-classes"
+version = "0.1.0"
+description = "Lightweight framework for exposing Python class methods as LangChain tools"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain-core>=0.3.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
